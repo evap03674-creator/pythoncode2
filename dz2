@@ -1,0 +1,13 @@
+class Cat:
+    def __init__(self, name):
+        self.name = name
+        self.energy = 50
+
+    def eat(self):
+        self.energy += 10
+
+    def play(self):
+        self.energy -= 10
+
+    def status(self):
+        print(f"{self.name}, енергія: {self.energy}")
